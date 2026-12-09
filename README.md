@@ -2,8 +2,8 @@
 
 A four-class NLP classifier that predicts how a movie plot summary frames Artificial Intelligence: **benefit**, **threat**, **mixed**, or **neutral**.
 
-- **Live app:** https://movie-ai-framing-classifier-h78wdvjgkpyu7waezkgg7d.streamlit.app/
-- **GitHub:** https://github.com/itsmeamna/movie-ai-framing-classifier
+- **Live app:** https://nlp-project-ntjgsdbmobimcnjz3jpjlc.streamlit.app/
+- **GitHub:** https://github.com/amnaamin22/nlp-project
 
 ## Dataset
 
