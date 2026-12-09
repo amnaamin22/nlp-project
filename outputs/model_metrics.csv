@@ -1,0 +1,5 @@
+Model,Accuracy,Precision (weighted),Recall (weighted),F1 (weighted),F1 (macro)
+Logistic Regression (balanced),0.4763,0.4716,0.4763,0.4736,0.4378
+Complement Naive Bayes,0.4613,0.4688,0.4613,0.4455,0.4025
+Decision Tree (balanced),0.3691,0.3803,0.3691,0.3734,0.3445
+Multinomial Naive Bayes,0.4514,0.4274,0.4514,0.3923,0.3221

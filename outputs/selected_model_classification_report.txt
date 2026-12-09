@@ -1,0 +1,15 @@
+Selected model: Logistic Regression (balanced)
+Accuracy: 0.4763
+Weighted F1: 0.4736
+Macro F1: 0.4378
+
+              precision    recall  f1-score   support
+
+     benefit       0.48      0.49      0.48       103
+       mixed       0.47      0.48      0.47       133
+     neutral       0.26      0.22      0.24        46
+      threat       0.55      0.56      0.56       119
+
+    accuracy                           0.48       401
+   macro avg       0.44      0.44      0.44       401
+weighted avg       0.47      0.48      0.47       401
