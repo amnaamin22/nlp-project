@@ -40,8 +40,6 @@ Class counts after cleaning:
 7. Evaluate accuracy, weighted precision, weighted recall, weighted F1, macro F1, classification reports and confusion matrices.
 8. Select the model with the highest macro F1 and save the model and vectorizer.
 
-**Note:** This revised pipeline uses Porter stemming, not POS-based lemmatization. Stemming is deterministic and does not require downloading NLTK corpora or tagger files when the Streamlit app starts.
-
 ## Model comparison
 
 The results below come from the included dataset, using the same stratified 80/20 holdout split.
@@ -90,11 +88,5 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Deploy on Streamlit Community Cloud
-
-1. Push the project folder to a GitHub repository.
-2. In Streamlit Community Cloud, create a new app and select that repository.
-3. Set the branch to `main` and the app file to `app.py`.
-4. Deploy and test all four classes with sample plot summaries.
 
 The app loads the saved model and vectorizer; it does not retrain the model during startup.
