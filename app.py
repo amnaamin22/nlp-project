@@ -47,8 +47,8 @@ examples = {
         "A friendly android helps a lonely boy and saves his family from danger."
     ),
     "Mixed effects": (
-        "A scientist builds an AI that cures disease, but it slowly begins to control "
-        "his life and choices."
+        "A scientist creates an android who becomes more human than her creator "
+        "expected, raising questions about trust and control."
     ),
 }
 choice = st.selectbox("Try an example", list(examples))
